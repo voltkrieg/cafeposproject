@@ -1,0 +1,30 @@
+.pal1 {
+    background-color: #603F26;
+    color: white;
+}
+
+.pal2 {
+    background-color: #6C4E31;
+    color: white;
+}
+
+.btn-primary{
+    border-color: #603F26;
+    background-color: #6C4E31;
+    
+    color: white;
+}
+
+.btn-primary:hover{
+    border-color: #6C4E31;
+    background-color: #6C4E31;
+    
+    color: white;
+}
+
+.btn-primary:active{
+    border-color: #6C4E31;
+    background-color: white;
+    
+    color: #6C4E31;
+}
